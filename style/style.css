@@ -41,7 +41,7 @@
   color: #002765;
   display: flex;
   align-items: center;
-  margin-bottom: 20px;
+  margin-bottom: 10px;
 }
 
 .todo-app img {
@@ -56,7 +56,7 @@
   background: #edeef0;
   border-radius: 30px;
   padding-left: 20px;
-  margin-bottom: 25px;
+  margin-bottom: 10px;
 }
 
 input {
@@ -69,15 +69,21 @@ input {
 }
 
 .add {
-  border: none;
-  outline: none;
-  padding: 16px 50px;
-  background: orangered;
-  color: #fff;
-  border-radius: 40px;
-  font-size: 16px;
-  cursor: pointer;
+   border: none;
+   outline: none;
+   padding: 16px 50px;
+   background: #00BC7D;
+   color: #fff;
+   border-radius: 40px;
+   font-size: 16px;
+   cursor: pointer;
+   transition: background 0,3s;
 }
+
+.add:hover{
+   background: #009966;
+}
+
 ul li {
   list-style: none;
   font-size: 17px;
@@ -124,6 +130,26 @@ ul li span {
 
 ul li span:hover {
   background-color: #edeef0;
+}
+
+.reset-btn {
+    width: 478px;
+    height: 40px;             
+    padding: 10px 20px;      
+    font-size: 14px;          
+    display: flex;
+    justify-content: center;
+    border: none;
+    outline: none;
+    background: #e74c3c;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 40px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.reset-btn:hover {
+    background: #c0392b;
 }
 
 #search-input {
